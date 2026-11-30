@@ -203,5 +203,27 @@
     "description": "Live sports and channels from PPV: live events, upcoming schedules, sports categories, alternate sources and search. Horizontal cards and editable website address. Browser-session playback with an optional player window for Play or browser checks.",
     "url": "https://raw.githubusercontent.com/jeanmailpoubelle-rgb/Stremed_cs3/main/PPV-v2.cs3",
     "name": "PPV"
+  },
+  {
+    "iconUrl": "https://anipm.pk/icon-512.png",
+    "fileHash": "sha256-f96eb9e54b11bb2601a58755b1786e5948ff1e38bea951f18d7638f12fbfe541",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/jeanmailpoubelle-rgb/Stremed_cs3",
+    "fileSize": 51053,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "Cloudstream Extension Contributors"
+    ],
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "OVA"
+    ],
+    "version": 1,
+    "internalName": "AniPm",
+    "description": "Ani.pm: portrait cards, source scores, Sub/Dub and Beta audio, verified HLS quality, season-specific MAL IDs for native segment skipping. Editable website address.",
+    "url": "https://raw.githubusercontent.com/jeanmailpoubelle-rgb/Stremed_cs3/main/AniPm-v1.cs3",
+    "name": "AniPm"
   }
 ]
