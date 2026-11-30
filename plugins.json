@@ -206,10 +206,10 @@
   },
   {
     "iconUrl": "https://anipm.pk/icon-512.png",
-    "fileHash": "sha256-5e800cbdc8fdeff83db278f2ab4f9f6673216766de60001fed6c8a036209e58f",
+    "fileHash": "sha256-445959f7290f380e428ca992f37f0cd1dd9834715dc61a32862a8955d3f61ddc",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/jeanmailpoubelle-rgb/Stremed_cs3",
-    "fileSize": 59678,
+    "fileSize": 60070,
     "status": 1,
     "language": "en",
     "authors": [
@@ -220,10 +220,10 @@
       "AnimeMovie",
       "OVA"
     ],
-    "version": 2,
+    "version": 3,
     "internalName": "AniPm",
     "description": "Ani.pm: portrait cards, source scores, Sub/Dub and Beta audio, verified HLS quality, season-specific MAL IDs for native segment skipping. Editable website address.",
-    "url": "https://raw.githubusercontent.com/jeanmailpoubelle-rgb/Stremed_cs3/main/AniPm-v2.cs3",
+    "url": "https://raw.githubusercontent.com/jeanmailpoubelle-rgb/Stremed_cs3/main/AniPm-v3.cs3",
     "name": "AniPm"
   }
 ]
