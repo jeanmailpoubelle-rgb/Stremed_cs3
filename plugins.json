@@ -105,10 +105,10 @@
   },
   {
     "iconUrl": "https://anime-sama.to/favicon.ico",
-    "fileHash": "sha256-8f3feafc9967f871e239970662ec001e5db858c4dc1385d9fb792df33e13d924",
+    "fileHash": "sha256-eb1446d6ec33b8b2faf64de1571f7f1d84849a628a8e9dbb4127f0a060dd8936",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/jeanmailpoubelle-rgb/Stremed_cs3",
-    "fileSize": 89865,
+    "fileSize": 89954,
     "status": 1,
     "language": "fr",
     "authors": [
@@ -119,10 +119,10 @@
       "AnimeMovie",
       "OVA"
     ],
-    "version": 13,
+    "version": 14,
     "internalName": "AnimeSama",
     "description": "Anime-Sama : sélecteur VF/VOSTFR sur la fiche, saisons/sagas/films dans l'ordre du site, langue conservée avec Suivant et épisodes indisponibles signalés. Cartes horizontales sans padding. Sibnet exclu. Adresse modifiable.",
-    "url": "https://raw.githubusercontent.com/jeanmailpoubelle-rgb/Stremed_cs3/main/AnimeSama-v13.cs3",
+    "url": "https://raw.githubusercontent.com/jeanmailpoubelle-rgb/Stremed_cs3/main/AnimeSama-v14.cs3",
     "name": "Anime-Sama"
   },
   {
