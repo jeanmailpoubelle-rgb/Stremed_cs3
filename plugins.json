@@ -186,10 +186,10 @@
     "name": "YesHD"
   },
   {
-    "fileHash": "sha256-0c106977e17a961bd0808e892e36fac2a12cbbc2a8d17fdbfb4c149a71c5803f",
+    "fileHash": "sha256-e05c0d7d73e51db24e8f75a8e5d3d28f5462e7f77f37c31a25e95cd161ad6257",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/jeanmailpoubelle-rgb/Stremed_cs3",
-    "fileSize": 63616,
+    "fileSize": 63609,
     "status": 1,
     "language": "en",
     "authors": [
@@ -198,10 +198,10 @@
     "tvTypes": [
       "Live"
     ],
-    "version": 2,
+    "version": 3,
     "internalName": "PPV",
     "description": "Live sports and channels from PPV: live events, upcoming schedules, sports categories, alternate sources and search. Horizontal cards and editable website address. Browser-session playback with an optional player window for Play or browser checks.",
-    "url": "https://raw.githubusercontent.com/jeanmailpoubelle-rgb/Stremed_cs3/main/PPV-v2.cs3",
+    "url": "https://raw.githubusercontent.com/jeanmailpoubelle-rgb/Stremed_cs3/main/PPV-v3.cs3",
     "name": "PPV"
   },
   {
