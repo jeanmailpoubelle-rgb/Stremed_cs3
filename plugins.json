@@ -104,11 +104,11 @@
     "name": "Frembed"
   },
   {
-    "iconUrl": "https://anime-sama.to/favicon.ico",
-    "fileHash": "sha256-eb1446d6ec33b8b2faf64de1571f7f1d84849a628a8e9dbb4127f0a060dd8936",
+    "iconUrl": "https://anime-sama.tv/favicon.ico",
+    "fileHash": "sha256-3c04e5184912a35577e223988c22ce87eddf4a9dcaf6fb5383fa281d087f1ace",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/jeanmailpoubelle-rgb/Stremed_cs3",
-    "fileSize": 89954,
+    "fileSize": 90067,
     "status": 1,
     "language": "fr",
     "authors": [
@@ -119,10 +119,10 @@
       "AnimeMovie",
       "OVA"
     ],
-    "version": 14,
+    "version": 15,
     "internalName": "AnimeSama",
     "description": "Anime-Sama : sélecteur VF/VOSTFR sur la fiche, saisons/sagas/films dans l'ordre du site, langue conservée avec Suivant et épisodes indisponibles signalés. Cartes horizontales sans padding. Sibnet exclu. Adresse modifiable.",
-    "url": "https://raw.githubusercontent.com/jeanmailpoubelle-rgb/Stremed_cs3/main/AnimeSama-v14.cs3",
+    "url": "https://raw.githubusercontent.com/jeanmailpoubelle-rgb/Stremed_cs3/main/AnimeSama-v15.cs3",
     "name": "Anime-Sama"
   },
   {
