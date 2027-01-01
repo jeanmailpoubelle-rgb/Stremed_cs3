@@ -81,11 +81,11 @@
     "name": "WiTV"
   },
   {
-    "iconUrl": "https://frembed.bar/favicon-32x32.png",
-    "fileHash": "sha256-2c9160e49b2ea8564efcfbef25fec13f9cd4d53591799b35e73c4433ec9b2ee0",
+    "iconUrl": "https://frembed.blog/favicon-32x32.png",
+    "fileHash": "sha256-94c5f4a2e127c4bc19086746da582d716e76389684808091a0b378de6fd0d751",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/jeanmailpoubelle-rgb/Stremed_cs3",
-    "fileSize": 58624,
+    "fileSize": 66092,
     "status": 1,
     "language": "fr",
     "authors": [
@@ -97,10 +97,10 @@
       "Anime",
       "AnimeMovie"
     ],
-    "version": 7,
+    "version": 8,
     "internalName": "Frembed",
     "description": "Films, séries et animés Frembed : affiches verticales, recherche, saisons et épisodes, lecteur VIP public et serveurs VF/VOSTFR/VO, adresse du site modifiable.",
-    "url": "https://raw.githubusercontent.com/jeanmailpoubelle-rgb/Stremed_cs3/main/Frembed-v7.cs3",
+    "url": "https://raw.githubusercontent.com/jeanmailpoubelle-rgb/Stremed_cs3/main/Frembed-v8.cs3",
     "name": "Frembed"
   },
   {
