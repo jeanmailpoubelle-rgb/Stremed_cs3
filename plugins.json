@@ -105,10 +105,10 @@
   },
   {
     "iconUrl": "https://anime-sama.tv/favicon.ico",
-    "fileHash": "sha256-9a0d625fde1a086abd15697975529aa29438374212bc7840f559561e0ba20244",
+    "fileHash": "sha256-b177d07358d0a5faff34c585e16514020ee33a50985abab91baaec7bd01ccd01",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/jeanmailpoubelle-rgb/Stremed_cs3",
-    "fileSize": 107707,
+    "fileSize": 110511,
     "status": 1,
     "language": "fr",
     "authors": [
@@ -119,10 +119,10 @@
       "AnimeMovie",
       "OVA"
     ],
-    "version": 20,
+    "version": 21,
     "internalName": "AnimeSama",
     "description": "Anime-Sama : sélecteur VF/VOSTFR sur la fiche, saisons/sagas/films dans l'ordre du site, langue conservée avec Suivant et épisodes indisponibles signalés. Cartes horizontales sans padding. Sibnet exclu. Adresse modifiable.",
-    "url": "https://raw.githubusercontent.com/jeanmailpoubelle-rgb/Stremed_cs3/main/AnimeSama-v20.cs3",
+    "url": "https://raw.githubusercontent.com/jeanmailpoubelle-rgb/Stremed_cs3/main/AnimeSama-v21.cs3",
     "name": "Anime-Sama"
   },
   {
@@ -228,10 +228,10 @@
   },
   {
     "iconUrl": "https://aniverse.fr/favicon.ico",
-    "fileHash": "sha256-17492e52bcf589c2bc354199d7ac973b2ea57b17233aec22fb9958b9b31d0b97",
+    "fileHash": "sha256-e74eede61ccc50bb85cb25e6c7c50c6e5e2336f02e79d3d0930882c0acb6c446",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/jeanmailpoubelle-rgb/Stremed_cs3",
-    "fileSize": 45786,
+    "fileSize": 50219,
     "status": 1,
     "language": "fr",
     "authors": [
@@ -242,10 +242,10 @@
       "AnimeMovie",
       "OVA"
     ],
-    "version": 1,
+    "version": 2,
     "internalName": "Aniverse",
     "description": "Aniverse : affiches verticales, recherche, épisodes VOSTFR et Dub, saisons et films liés dans les recommandations.",
-    "url": "https://raw.githubusercontent.com/jeanmailpoubelle-rgb/Stremed_cs3/main/Aniverse-v1.cs3",
+    "url": "https://raw.githubusercontent.com/jeanmailpoubelle-rgb/Stremed_cs3/main/Aniverse-v2.cs3",
     "name": "Aniverse"
   }
 ]
