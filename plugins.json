@@ -250,10 +250,10 @@
   },
   {
     "iconUrl": "https://movix.taxi/movix.png",
-    "fileHash": "sha256-69efcb83321c41cb46b8c9a617206903df50f412f06d5aa134cb91051872d272",
+    "fileHash": "sha256-2ca854951c303a121d409d4b490d55714522a0ac4c244e63e94eb289aa92732e",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/jeanmailpoubelle-rgb/Stremed_cs3",
-    "fileSize": 73094,
+    "fileSize": 74530,
     "status": 1,
     "language": "fr",
     "authors": [
@@ -263,10 +263,10 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 1,
+    "version": 2,
     "internalName": "Movix",
     "description": "Films et séries Movix : recherche, affiches verticales, catalogue Vodix, lecteurs VF/VOSTFR/MULTI et adresse modifiable.",
-    "url": "https://raw.githubusercontent.com/jeanmailpoubelle-rgb/Stremed_cs3/main/Movix-v1.cs3",
+    "url": "https://raw.githubusercontent.com/jeanmailpoubelle-rgb/Stremed_cs3/main/Movix-v2.cs3",
     "name": "Movix"
   }
 ]
